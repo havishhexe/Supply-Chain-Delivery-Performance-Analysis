@@ -1,6 +1,8 @@
 # Supply Chain Data Analysis
 
 This project analyzes supply chain order data to understand late deliveries.
+<img width="1073" height="598" alt="image" src="https://github.com/user-attachments/assets/5aeed4a3-f55a-4a8c-a3a4-61b97c58cf31" />
+
 
 ## Tools
 
