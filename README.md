@@ -17,6 +17,10 @@ This project analyzes supply chain order data to understand late deliveries.
 - `cleaned_supply_chain.csv` - Cleaned source data
 - `supply_chain.db` - SQLite database
 - `shipping_mode_late_rate.sql` - Business questions and SQL answers
+- `DataCoSupplyChainDataset.csv` - Original supply chain dataset
+- `DescriptionDataCoSupplyChain.csv` - Dataset field descriptions
+- `tokenized_access_logs.csv` - Tokenized access log data
+- `zq.pbix` - Power BI project report
 
 ## Key Analysis
 
